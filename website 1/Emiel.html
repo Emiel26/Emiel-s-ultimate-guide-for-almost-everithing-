@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emiel's ultimate guide for almost everithing!</title>
+	
+	<!-- SEO Meta Tags -->
+    <meta name="description" content="Emiel's ultimate guide for almost everything - leer nieuwe dingen, stel vragen en ontdek gratis kookrecepten.">
+    <meta name="keywords" content="Emiel, gids, leren, gratis recepten, vragen stellen, kennis, uitleg">
+    <meta name="author" content="Emiel">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph voor sociale media -->
+    <meta property="og:title" content="Emiel's ultimate guide for almost everything!">
+    <meta property="og:description" content="Leer nieuwe dingen, stel vragen en ontdek gratis kookrecepten.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jouwwebsite.nl">
+    <meta property="og:image" content="https://jouwwebsite.nl/afbeelding.jpg">
+
+
+	<style>
+	    body {
+		    background-color: green;
+			font-family: "Times New Roman", serif;
+			color: orange;
+			text-align: center;
+			margin-top: 50px;
+		}
+		h1 {
+		     color: orange;
+		}
+		p  {
+		    font-size: 18px;
+		}
+		.button {
+		    display: inline-block;
+			padding: 10Px 20px;
+			margin: 10px;
+			background-color: red;
+			color: black;
+			text-decoration: none;
+			border-radius: 5px;
+		}
+		.button:hover {
+		    background-color: white;
+		}
+		input[type="text"] {
+		   width: 300px;
+		   padding: 8px;
+		   border: none;
+		   border-radius: 4px;
+		}
+		button {
+		   padding: 8px 12px;
+		   border: none;
+		   background-color: red;
+		   color: black;
+		   border-radius: 4px;
+		   cursor: pointer;
+		}
+		button:hover {
+		    background-color: white;
+		}
+		.section {
+		     margin: 20px 0;
+		}
+	</style>
+</head>
+<body>
+    <h1>Emiel's ultimate guide for almost everithing!</h1>
+	
+	<!-- Adresbalk -->
+	<div class="section">
+	    <h2>Ga naar een webadres</h2>
+		<form onsubmit="gaNaarAdres(); return false;">
+		    <input type="text" id="adres" placeholder="https://www.bing.com">
+			<button type="submit">Ga</button>
+		</form>
+	</div>
+	
+	<!-- Intro -->
+    <p>Leer je graag dingen?
+	   Dan is hier de plek.
+	   Je kunt op mijn website dingen opzoeken, maar ook dingen vragen aan mij en Uitgeschreven kook recepten vinden.
+       Dit is dus de plek voor mensen die over verschillende dingen willen bij leren.
+       <strong>"EN HET IS VOLLEDIG GRATIS8"</strong>
+	</p>
+	
+	<!-- Terugknop -->
+	<div class="section">
+	    <a href="index.html" class="button">HOME</a>
+	</div>
+	
+	<!-- Vier knoppen met titels -->
+	<div class="section">
+	    <h2>Onderwerp 1</h2>
+		<a href="uitleg1.html" class="button">bekijk uitleg 1 moet nog geschreven worden</a>
+	</div>
+	
+	<div class="section">
+	    <h2>Onderwerp 2</h2>
+		<a href="uitleg2.html" class="button">bekijk uitleg 2 moet nog geschreven worden</a>
+	</div>
+	
+	<div class="section">
+	    <h2>Onderwerp 3</h2>
+		<a href="uitleg3.html" class="button">bekijk uitleg 3 moet nog geschreven worden</a>
+	</div>
+	
+	<div class="section">
+	    <h2>Onderwerp 4</h2>
+		<a href="uitleg4.html" class="button">bekijk uitleg 4 moet nog geschreven worden</a>
+	</div>
+
+    <script>
+        function gaNaarAdres() {
+            let url = document.getElementById("adres").value.trim();
+            if (url && !url.startsWith("http://") && !url.startsWith("https://")) {
+                url = "https://" + url;
+            }
+            window.open(url, "_blank");
+        }
+    </script>
+</body>
+</html>
